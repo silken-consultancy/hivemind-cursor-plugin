@@ -32,6 +32,13 @@ ferramentas que os prompts `boot` e `end-session` usam (o servidor também orien
 sozinho). Se o engram não responder, a sessão não começa — o agente deve parar e avisar, nunca
 improvisar.
 
+## Upload de arquivos do Studio (opcional)
+
+Para enviar arquivos ao Studio pelo terminal do agente, adicione uma única vez
+`node shared/ops/upload.mjs` à lista de comandos permitidos do Cursor (Settings → Agents → Auto-Run →
+Command Allowlist). Assim o agente roda o uploader sem pedir aprovação a cada arquivo; o uploader não
+guarda nenhuma credencial e só envia para os hosts de armazenamento fixados no próprio script.
+
 ## Verificar
 
 - [ ] **Conexão** — o MCP server `engram` aparece conectado em Settings → MCP.
